@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="340" viewBox="0 0 440 340" role="img" aria-label="Jeeva Raksha: AI-powered rescue dispatch platform with LLM severity triage, live GPS tracking, rescuer dispatch and a focused vet and shelter map.">
+<title>Jeeva Raksha: AI-powered rescue dispatch platform with LLM severity triage, live GPS tracking, rescuer dispatch and a focused vet and shelter map.</title>
+<defs>
+  <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1A33"/>
+    <stop offset=".55" stop-color="#070B16"/>
+    <stop offset="1" stop-color="#05070D"/>
+  </linearGradient>
+  <linearGradient id="edgeg" x1="0" x2="1">
+    <stop offset="0" stop-color="#00D4FF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#00D4FF" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#00D4FF" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#2FA8FF" stroke-opacity=".045"/>
+  </pattern>
+  <clipPath id="clip"><rect width="440" height="340" rx="18"/></clipPath>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+  .mono{font-family:'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, Menlo, 'Liberation Mono', monospace}
+  .pre{white-space:pre}
+  .edge{animation:edge 7s linear infinite}
+  @keyframes edge{from{transform:translateX(0)}to{transform:translateX(760px)}}
+  
+</style>
+<g clip-path="url(#clip)">
+  <rect width="440" height="340" fill="url(#cardbg)"/>
+  <rect width="440" height="340" fill="url(#grid)"/>
+  <rect class="edge" x="-320" y="0" width="320" height="2" fill="url(#edgeg)"/>
+  <text x="24" y="42" class="mono" font-size="11.5" letter-spacing="2" fill="#00D4FF">PROJECT · 03</text><text x="24" y="76" class="sans" font-size="28" font-weight="700" letter-spacing="3" fill="#E6F1FF">JEEVA RAKSHA</text><text x="24" y="100" class="sans" font-size="15" font-weight="600" fill="#2FA8FF">AI Rescue Dispatch</text><text x="24" y="120" class="sans" font-size="13" fill="#8BA3C7">intelligent emergency response</text><path d="M26 155l6 4.5-6 4.5z" fill="#00D4FF"/><text x="40" y="164" class="sans" font-size="13.5" fill="#C9D7EE">LLM severity triage</text><path d="M26 183l6 4.5-6 4.5z" fill="#00D4FF"/><text x="40" y="192" class="sans" font-size="13.5" fill="#C9D7EE">Live GPS tracking</text><path d="M26 211l6 4.5-6 4.5z" fill="#00D4FF"/><text x="40" y="220" class="sans" font-size="13.5" fill="#C9D7EE">Rescuer dispatch</text><path d="M26 239l6 4.5-6 4.5z" fill="#00D4FF"/><text x="40" y="248" class="sans" font-size="13.5" fill="#C9D7EE">Vet &amp; shelter map</text><text x="24" y="304" class="mono" font-size="10.5" fill="#4A5F82">report → triage → dispatch → track</text><g fill="none" stroke="#2FA8FF" stroke-opacity=".2"><circle cx="336" cy="212" r="26"/><circle cx="336" cy="212" r="52"/><circle cx="336" cy="212" r="78"/><line x1="258" y1="212" x2="414" y2="212"/><line x1="336" y1="134" x2="336" y2="290"/></g><g><path d="M336 212L414.0 212.0A78 78 0 0 0 412.8 198.5Z" fill="#00D4FF" fill-opacity="0.42"/><path d="M336 212L412.8 198.5A78 78 0 0 0 407.3 180.3Z" fill="#00D4FF" fill-opacity="0.2"/><path d="M336 212L407.3 180.3A78 78 0 0 0 390.2 155.9Z" fill="#00D4FF" fill-opacity="0.08"/><line x1="336" y1="212" x2="414.0" y2="212.0" stroke="#00D4FF" stroke-width="1.6"/><animateTransform attributeName="transform" type="rotate" from="0 336 212" to="360 336 212" dur="4.0s" repeatCount="indefinite"/></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.5;.75;1" dur="4.0s" begin="0.44s" repeatCount="indefinite"/><line x1="336" y1="212" x2="377.4" y2="246.7" stroke="#FFC857" stroke-opacity=".7" stroke-dasharray="3 3"/><circle cx="377.4" cy="246.7" r="4.5" fill="#FFC857" filter="url(#glow)"/><circle cx="377.4" cy="246.7" r="4.5" fill="none" stroke="#FFC857"><animate attributeName="r" values="4.5;15" dur="1s" begin="0.44s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1s" begin="0.44s" repeatCount="indefinite"/></circle><text x="369.4" y="238.7" text-anchor="end" class="mono" font-size="9" letter-spacing=".8" fill="#FFC857">HIGH</text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.5;.75;1" dur="4.0s" begin="1.72s" repeatCount="indefinite"/><line x1="336" y1="212" x2="278.0" y2="239.0" stroke="#FF6B8B" stroke-opacity=".7" stroke-dasharray="3 3"/><circle cx="278.0" cy="239.0" r="4.5" fill="#FF6B8B" filter="url(#glow)"/><circle cx="278.0" cy="239.0" r="4.5" fill="none" stroke="#FF6B8B"><animate attributeName="r" values="4.5;15" dur="1s" begin="1.72s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1s" begin="1.72s" repeatCount="indefinite"/></circle><text x="286.0" y="231.0" text-anchor="start" class="mono" font-size="9" letter-spacing=".8" fill="#FF6B8B">CRITICAL</text></g><g opacity="0"><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.5;.75;1" dur="4.0s" begin="2.91s" repeatCount="indefinite"/><line x1="336" y1="212" x2="330.7" y2="174.4" stroke="#00D4FF" stroke-opacity=".7" stroke-dasharray="3 3"/><circle cx="330.7" cy="174.4" r="4.5" fill="#00D4FF" filter="url(#glow)"/><circle cx="330.7" cy="174.4" r="4.5" fill="none" stroke="#00D4FF"><animate attributeName="r" values="4.5;15" dur="1s" begin="2.91s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="1s" begin="2.91s" repeatCount="indefinite"/></circle><text x="338.7" y="166.4" text-anchor="start" class="mono" font-size="9" letter-spacing=".8" fill="#00D4FF">LOW</text></g><circle cx="336" cy="212" r="6" fill="#0B1A33" stroke="#00D4FF" stroke-width="1.6"/><circle cx="336" cy="212" r="2.4" fill="#00D4FF"/><text x="336" y="308" text-anchor="middle" class="mono" font-size="10" fill="#4A5F82">dispatch radar</text>
+</g>
+<rect x=".5" y=".5" width="439" height="339" rx="18" fill="none" stroke="#1F2A44"/>
+</svg>

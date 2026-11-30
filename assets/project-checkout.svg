@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Bounded Agentic Checkout: autonomous AI buyer agents negotiate with a LangGraph seller agent; a separate deterministic zero-LLM Policy Gate approves or rejects every payment decision before Razorpay test-mode payment; every step goes to a hash-chained audit log.">
+<title>Bounded Agentic Checkout: autonomous AI buyer agents negotiate with a LangGraph seller agent; a separate deterministic zero-LLM Policy Gate approves or rejects every payment decision before Razorpay test-mode payment; every step goes to a hash-chained audit log.</title>
+<defs>
+  <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1A33"/>
+    <stop offset=".55" stop-color="#070B16"/>
+    <stop offset="1" stop-color="#05070D"/>
+  </linearGradient>
+  <linearGradient id="edgeg" x1="0" x2="1">
+    <stop offset="0" stop-color="#00D4FF" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#00D4FF" stop-opacity=".9"/>
+    <stop offset="1" stop-color="#00D4FF" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#2FA8FF" stroke-opacity=".045"/>
+  </pattern>
+  <clipPath id="clip"><rect width="900" height="360" rx="18"/></clipPath>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="3" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+  .mono{font-family:'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, Menlo, 'Liberation Mono', monospace}
+  .pre{white-space:pre}
+  .edge{animation:edge 7s linear infinite}
+  @keyframes edge{from{transform:translateX(0)}to{transform:translateX(1220px)}}
+  @keyframes o1{0%,1.9%{transform:translateX(0);opacity:0}2.0%{transform:translateX(0);opacity:1}11.0%{transform:translateX(48px);opacity:1}11.1%,100%{transform:translateX(48px);opacity:0}}
+@keyframes c1{0%,13.9%{transform:translateX(0);opacity:0}14.0%{transform:translateX(0);opacity:1}23.0%{transform:translateX(-48px);opacity:1}23.1%,100%{transform:translateX(-48px);opacity:0}}
+@keyframes o2{0%,25.9%{transform:translateX(0);opacity:0}26.0%{transform:translateX(0);opacity:1}35.0%{transform:translateX(48px);opacity:1}35.1%,100%{transform:translateX(48px);opacity:0}}
+@keyframes deal{0%,39.9%{transform:translateX(0);opacity:0}40.0%{transform:translateX(0);opacity:1}48.0%{transform:translateX(48px);opacity:1}48.1%,100%{transform:translateX(48px);opacity:0}}
+@keyframes pay{0%,63.9%{transform:translateX(0);opacity:0}64.0%{transform:translateX(0);opacity:1}71.0%{transform:translateX(48px);opacity:1}71.1%,100%{transform:translateX(48px);opacity:0}}
+@keyframes log{0%,75.9%{transform:translateX(0);opacity:0}76.0%{transform:translateX(0);opacity:1}83.0%{transform:translateX(48px);opacity:1}83.1%,100%{transform:translateX(48px);opacity:0}}
+@keyframes t1{0%,1.9%{opacity:0}2.0%,12.0%{opacity:1}12.1%,100%{opacity:0}}
+@keyframes t2{0%,13.9%{opacity:0}14.0%,24.0%{opacity:1}24.1%,100%{opacity:0}}
+@keyframes t3{0%,25.9%{opacity:0}26.0%,37.0%{opacity:1}37.1%,100%{opacity:0}}
+@keyframes chk{0%,47.9%{opacity:0}48.0%,61.0%{opacity:1}61.1%,100%{opacity:0}}
+@keyframes ok{0%,60.9%{opacity:0}61.0%,96.0%{opacity:1}96.1%,100%{opacity:0}}
+@keyframes auth{0%,70.9%{opacity:0}71.0%,96.0%{opacity:1}96.1%,100%{opacity:0}}
+@keyframes row{0%,82.9%{opacity:0}83.0%,96.0%{opacity:1}96.1%,100%{opacity:0}}
+@keyframes gate{0%,60%{stroke-opacity:.55}62%{stroke-opacity:1}96%{stroke-opacity:1}100%{stroke-opacity:.55}}
+@keyframes halo{0%,60%{opacity:0}63%{opacity:.55}96%{opacity:.25}100%{opacity:0}}
+@keyframes dots{0%{opacity:.2}50%{opacity:1}100%{opacity:.2}}
+.o1{animation:o1 7s linear infinite}
+.c1{animation:c1 7s linear infinite}
+.o2{animation:o2 7s linear infinite}
+.deal{animation:deal 7s linear infinite}
+.pay{animation:pay 7s linear infinite}
+.log{animation:log 7s linear infinite}
+.t1{animation:t1 7s linear infinite}
+.t2{animation:t2 7s linear infinite}
+.t3{animation:t3 7s linear infinite}
+.chk{animation:chk 7s linear infinite}
+.ok{animation:ok 7s linear infinite}
+.auth{animation:auth 7s linear infinite}
+.row{animation:row 7s linear infinite}
+.halo{animation:halo 7s linear infinite}
+.gate{animation:gate 7s linear infinite}
+.blink{animation:dots .9s ease-in-out infinite}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="900" height="360" fill="url(#cardbg)"/>
+  <rect width="900" height="360" fill="url(#grid)"/>
+  <rect class="edge" x="-320" y="0" width="320" height="2" fill="url(#edgeg)"/>
+  <text x="28" y="46" class="mono" font-size="11.5" letter-spacing="2" fill="#00D4FF">PROJECT · 01</text><text x="28" y="80" class="sans" font-size="27" font-weight="700" letter-spacing="1" fill="#E6F1FF">Bounded Agentic Checkout</text><text x="28" y="108" class="sans" font-size="15" fill="#8BA3C7">Autonomous buyer agents negotiate. A deterministic Policy Gate decides whether money moves.</text><rect x="716" y="30" width="160" height="26" rx="13" fill="#00D4FF" fill-opacity=".08" stroke="#00D4FF" stroke-opacity=".5"/><text x="796" y="47" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1.5" fill="#00D4FF">AGENTIC · FINTECH</text><g stroke="#2FA8FF" stroke-opacity=".35" stroke-dasharray="3 4"><line x1="156" y1="185.0" x2="204" y2="185.0"/><line x1="156" y1="207.0" x2="204" y2="207.0"/><line x1="336" y1="196.0" x2="384" y2="196.0"/><line x1="544" y1="196.0" x2="592" y2="196.0"/><line x1="716" y1="196.0" x2="764" y2="196.0"/></g><rect class="halo" x="378" y="144" width="172" height="104" rx="16" fill="none" stroke="#00D4FF" stroke-width="6" stroke-opacity=".35" filter="url(#glow)" opacity="0"/><rect x="24" y="150" width="132" height="92" rx="12" fill="#0B1A33" fill-opacity=".75" stroke="#1F2A44" stroke-width="1"/><text x="90.0" y="174" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.2" fill="#4A5F82">AUTONOMOUS</text><text x="90.0" y="200" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#E6F1FF">Buyer Agent</text><text x="90.0" y="222" text-anchor="middle" class="mono" font-size="10.5" fill="#8BA3C7">LLM negotiator</text><rect x="204" y="150" width="132" height="92" rx="12" fill="#0B1A33" fill-opacity=".75" stroke="#1F2A44" stroke-width="1"/><text x="270.0" y="174" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.2" fill="#4A5F82">LANGGRAPH</text><text x="270.0" y="200" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#E6F1FF">Seller Agent</text><text x="270.0" y="222" text-anchor="middle" class="mono" font-size="10.5" fill="#8BA3C7">LLM negotiator</text><rect class="gate" x="384" y="150" width="160" height="92" rx="12" fill="#0B1A33" fill-opacity=".75" stroke="#00D4FF" stroke-width="1.6"/><text x="464.0" y="174" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.2" fill="#4A5F82">ZERO-LLM</text><text x="464.0" y="200" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#E6F1FF">Policy Gate</text><rect x="592" y="150" width="124" height="92" rx="12" fill="#0B1A33" fill-opacity=".75" stroke="#1F2A44" stroke-width="1"/><text x="654.0" y="174" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.2" fill="#4A5F82">TEST MODE</text><text x="654.0" y="200" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#E6F1FF">Razorpay</text><rect x="764" y="150" width="112" height="92" rx="12" fill="#0B1A33" fill-opacity=".75" stroke="#1F2A44" stroke-width="1"/><text x="820.0" y="174" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.2" fill="#4A5F82">TAMPER-EVIDENT</text><text x="820.0" y="200" text-anchor="middle" class="sans" font-size="15.5" font-weight="700" fill="#E6F1FF">Audit Log</text><text x="464.0" y="224" text-anchor="middle" class="mono" font-size="10.5" fill="#8BA3C7">deterministic rules</text><g class="chk" opacity="0"><rect x="408.0" y="252" width="112" height="22" rx="11" fill="#FFC857" fill-opacity=".1" stroke="#FFC857" stroke-opacity=".6"/><text x="464.0" y="267" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1" fill="#FFC857">VALIDATING<tspan class="blink">…</tspan></text></g><g class="ok" opacity="0"><rect x="408.0" y="252" width="112" height="22" rx="11" fill="#3DDC97" fill-opacity=".1" stroke="#3DDC97" stroke-opacity=".6"/><text x="464.0" y="267" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1" fill="#3DDC97">APPROVED ✓</text></g><text x="654.0" y="224" text-anchor="middle" class="mono" font-size="10.5" fill="#8BA3C7">payment</text><g class="auth" opacity="0"><rect x="604.0" y="252" width="100" height="22" rx="11" fill="#2FA8FF" fill-opacity=".1" stroke="#2FA8FF" stroke-opacity=".6"/><text x="654.0" y="267" text-anchor="middle" class="mono" font-size="10.5" letter-spacing="1" fill="#2FA8FF">AUTHORIZED</text></g><text x="780" y="218" class="mono" font-size="9.5" fill="#4A5F82">#a91f… ✓</text><text x="780" y="231" class="mono" font-size="9.5" fill="#4A5F82">#3c07… ✓</text><g class="row" opacity="0"><rect x="774" y="252" width="92" height="22" rx="11" fill="#00D4FF" fill-opacity=".1" stroke="#00D4FF" stroke-opacity=".6"/><text x="820.0" y="267" text-anchor="middle" class="mono" font-size="10.5" fill="#00D4FF">+ #e5b2…</text></g><text class="t1 mono" opacity="0" x="180" y="138" text-anchor="middle" font-size="10.5" fill="#2FA8FF">offer →</text><text class="t2 mono" opacity="0" x="180" y="138" text-anchor="middle" font-size="10.5" fill="#2FA8FF">← counter</text><text class="t3 mono" opacity="0" x="180" y="138" text-anchor="middle" font-size="10.5" fill="#2FA8FF">accept →</text><circle class="o1" cx="156" cy="185.0" r="4.5" fill="#00D4FF" filter="url(#glow)" opacity="0"/><circle class="c1" cx="204" cy="207.0" r="4.5" fill="#2FA8FF" filter="url(#glow)" opacity="0"/><circle class="o2" cx="156" cy="185.0" r="4.5" fill="#00D4FF" filter="url(#glow)" opacity="0"/><circle class="deal" cx="336" cy="196.0" r="4.5" fill="#E6F1FF" filter="url(#glow)" opacity="0"/><circle class="pay" cx="544" cy="196.0" r="4.5" fill="#3DDC97" filter="url(#glow)" opacity="0"/><circle class="log" cx="716" cy="196.0" r="4.5" fill="#00D4FF" filter="url(#glow)" opacity="0"/><text x="450.0" y="296" text-anchor="middle" class="mono" font-size="11.5" fill="#4A5F82">LLMs frame the deal  ·  a zero-LLM gate decides if it is real  ·  every step is audited</text><g transform="translate(126.5,314.0)"><rect width="83.4" height="24" rx="12" fill="#2FA8FF" fill-opacity=".08" stroke="#2FA8FF" stroke-opacity=".45"/><text x="41.7" y="16" text-anchor="middle" class="mono" font-size="11" fill="#2FA8FF">LangGraph</text></g><g transform="translate(217.9,314.0)"><rect width="96.6" height="24" rx="12" fill="#2FA8FF" fill-opacity=".08" stroke="#2FA8FF" stroke-opacity=".45"/><text x="48.3" y="16" text-anchor="middle" class="mono" font-size="11" fill="#2FA8FF">Policy Gate</text></g><g transform="translate(322.5,314.0)"><rect width="142.8" height="24" rx="12" fill="#2FA8FF" fill-opacity=".08" stroke="#2FA8FF" stroke-opacity=".45"/><text x="71.4" y="16" text-anchor="middle" class="mono" font-size="11" fill="#2FA8FF">Razorpay Test Mode</text></g><g transform="translate(473.3,314.0)"><rect width="169.2" height="24" rx="12" fill="#2FA8FF" fill-opacity=".08" stroke="#2FA8FF" stroke-opacity=".45"/><text x="84.6" y="16" text-anchor="middle" class="mono" font-size="11" fill="#2FA8FF">Hash-chained Audit Log</text></g><g transform="translate(650.5,314.0)"><rect width="123.0" height="24" rx="12" fill="#2FA8FF" fill-opacity=".08" stroke="#2FA8FF" stroke-opacity=".45"/><text x="61.5" y="16" text-anchor="middle" class="mono" font-size="11" fill="#2FA8FF">Red-team Tested</text></g>
+</g>
+<rect x=".5" y=".5" width="899" height="359" rx="18" fill="none" stroke="#1F2A44"/>
+</svg>
